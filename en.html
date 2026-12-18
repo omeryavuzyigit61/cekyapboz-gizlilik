@@ -29,18 +29,18 @@
       <h1>ÇekYapBoz Privacy Policy</h1>
       <a class="lang-link" href="./index.html">Türkçe</a>
     </div>
-    <p class="meta">Last updated: <time datetime="2026-12-12">12 December 2026</time></p>
-    <span class="badge">Ad-Free · Family-Safe · No Personal Data Collected</span>
+    <p class="meta">Last updated: <time datetime="2026-12-19">19 December 2026</time></p>
+    <span class="badge">Family-Safe · Ads only for 18+ with consent</span>
   </header>
 
-  <p>This policy explains how the ÇekYapBoz Android game (<code>com.cekyapboz.app</code>) handles photos, music, local records and optional online game features. ÇekYapBoz shows no ads and uses no advertising IDs (AAID) or third-party tracking SDKs. You can play without creating an account; optional leaderboards, ranked leagues and 1v1 friend duels use a privacy-preserving anonymous identifier.</p>
+  <p>This policy explains how the ÇekYapBoz Android game (<code>com.cekyapboz.app</code>) handles photos, music, local records and optional online game features. The app does not read the advertising ID (AAID) and uses no third-party tracking SDKs. Ads may appear only under the conditions in “Advertising preferences” below. You can play without creating an account; optional leaderboards, ranked leagues and 1v1 friend duels use a privacy-preserving anonymous identifier.</p>
 
-  <h2>Anonymous online profile and child-safe design</h2>
-  <p>ÇekYapBoz <strong>does not collect</strong> email addresses, phone numbers, real names, exact dates of birth, gender or location data. To power optional leaderboards, ranked leagues, the in-game Gold shop and friend duels, the app creates a random anonymous user ID (UUID) on the device.</p>
+  <h2>Profile and optional account</h2>
+  <p>ÇekYapBoz does <strong>not</strong> collect email addresses, phone numbers, real names, exact birth dates, gender or location. For Guest players a random anonymous identifier (UUID) is generated on the device. You can play as a Guest without an account or optionally create a permanent account with a <strong>Username and Password</strong>.</p>
   <ul>
-    <li><strong>Approved nickname and avatar:</strong> Players never enter free-text usernames; they use an automatically generated safe nickname from a curated word list (e.g., <em>Emerald Fox 42</em>) and a layered avatar (mascot, outfit, hat, board theme, snap effect).</li>
-    <li><strong>Recovery code (<code>CYB-...</code>):</strong> The optional recovery code for restoring progress on another device is stored on the server only as a one-way cryptographic hash, never in plain text.</li>
-    <li><strong>Optional age band:</strong> The optional age band setting (Unspecified / 5–7 / 8–10 / 11+) does not collect an exact birth date and is stored only as a broad category.</li>
+    <li><strong>Nickname or filtered username:</strong> Guest players use a nickname generated from a safe dictionary. A username chosen for an optional permanent account (3–20 characters) passes a two-layer safety filter on the device and the server; phone numbers, emails, links and inappropriate words are blocked.</li>
+    <li><strong>Password and recovery code (<code>CYB-...</code>):</strong> For permanent accounts the password is securely hashed by the Supabase authentication system. Because no email is collected, password reset works only through a recovery code stored as a one-way hash; you can sign out at any time.</li>
+    <li><strong>Optional age group:</strong> The age group preference in profile settings (Unspecified / 5–7 / 8–10 / 11+) does not collect an exact birth date and is stored only as a general category.</li>
   </ul>
 
   <h2>Leaderboards, ranked leagues and in-game shop</h2>
@@ -52,8 +52,8 @@
   </ul>
   <p>To keep ranked competitions fair, screenshots and screen recording are temporarily blocked during active ranked gameplay and reference photo peeks, and automatically re-enabled on the completion and sharing screen.</p>
 
-  <h2>Friend code and 1v1 shared puzzle duels (no chat)</h2>
-  <p>Players can add friends solely using a randomly generated shareable <strong>Friend Code (<code>ARK-XXXX-XXXX</code>)</strong> — there is no username search. The app contains <strong>no messaging, chat, comments, voice communication or free-text sharing.</strong> Friends can only challenge each other to solve the same puzzle map and difficulty (1v1 VS) and compare times and scores.</p>
+  <h2>Friend code, 3-mode Play with Friends and safe emojis (no chat)</h2>
+  <p>Players can add friends solely using a randomly generated shareable <strong>Friend Code (<code>ARK-XXXX-XXXX</code>)</strong>. The app contains <strong>no free-text messaging, chat, comments or voice communication.</strong> Friends can play together in 3 modes: <em>1v1 Speed Race</em>, live <em>Co-Op Shared Puzzle</em> and live <em>Piece Grab</em>. Only 8 predefined child-friendly emoji reactions can be sent during play and in the lobby, and they can be muted at any time.</p>
 
   <h2>Daily surprise artworks and cloud puzzle albums</h2>
   <p>The app downloads daily ranked surprise artworks and publisher-curated cloud puzzle albums from Supabase Storage and caches them on the device for offline play. All server-hosted artworks are pre-approved, child-safe illustrations.</p>
@@ -71,6 +71,7 @@
   <p>When Android backup is enabled, Android may back up some local app records or transfer them to a new device, depending on your device settings. You can manage backup in Android settings.</p>
 
   <h2>In-app purchases and Google Play Billing</h2>
+  <p>The free game includes a limited number of puzzles per mode. Premium (monthly or yearly subscription) unlocks all modes, friend matches and unlimited photos and removes ads. The Full Version is a one-time payment. Subscriptions renew automatically each period through your Google Play account until canceled; you can cancel any time under Subscriptions in Google Play. During the first 30 days after launch, the first period of Premium (first month or year, new subscribers) and the Full Version are 20% off; for subscriptions the discount applies to the first period only and it then renews at the regular price.</p>
   <p>Google Play processes payments for single-use puzzle credits and the Full Version. ÇekYapBoz does not see or store your card number, banking details or Google Account password. Google Play provides the product identifier, transaction status, purchase token and signed verification data, which the app uses locally to verify purchases, unlock access, restore the Full Version and prevent duplicate redemptions; payment receipts are not sent to developer servers.</p>
   <p>The Google Play Billing library used in the app may send technical diagnostic data (such as device model, manufacturer, Android version and network type) to Google to provide payment services and diagnose issues. You can manage purchase records in your Google Account and review details in the <a href="https://policies.google.com/privacy?hl=en">Google Privacy Policy</a>.</p>
   <p>When you earn the Night Fair reward, the app stores the expiry date in its settings on your device.</p>
@@ -83,8 +84,12 @@
     <li><strong>Deleting online anonymous records:</strong> To request permanent deletion of your anonymous profile, leaderboard scores, ranked league entries and friend links stored on Supabase, email <a href="mailto:adnanffo@gmail.com">adnanffo@gmail.com</a> with your generated nickname or <code>ARK-...</code> friend code. Requests are completed within 30 days.</li>
   </ul>
 
+  <h2>Advertising preferences</h2>
+  <p>Ads may be shown only to free accounts and only after launch (the first 30 days are ad-free). Premium and Full Version owners never see ads. In the ad-supported version, only free account holders who declare they are 18 or older and opt in may receive non-personalized ads after a game. We do not save your age response on our server. You can keep playing without opting in and withdraw permission in Settings.</p>
+  <p>Google AdMob may process IP address, device or account identifiers, interactions and diagnostic data to deliver ads, measure performance and prevent fraud. You can read about <a href="https://policies.google.com/technologies/partner-sites?hl=en">how Google uses data</a>.</p>
+
   <h2>Children's privacy</h2>
-  <p>ÇekYapBoz is designed with child safety first for families and children, including children under 13. The app does not ask children for personal information, email, real name, date of birth or contact details; it displays no ads and includes no player-to-player chat. The purchase screen reminds players to ask an adult for help, and parents can require purchase approval in Google Play settings. We recommend that a parent supervise children when taking, selecting or sharing personal photos.</p>
+  <p>ÇekYapBoz is designed with child safety first for families and children, including children under 13. The app does not ask children for personal information, email, real name, date of birth or contact details; it never shows ads to children (ads are offered only to players who declare they are 18 or older and opt in, are limited to general audiences (G) and are non-personalized) and includes no player-to-player chat. The purchase screen reminds players to ask an adult for help, and parents can require purchase approval in Google Play settings. We recommend that a parent supervise children when taking, selecting or sharing personal photos.</p>
 
   <h2>Contact and changes</h2>
   <p>Google Play publisher: <strong>Pandafy</strong> (developer: <strong>AffO</strong>). For privacy, access or deletion requests, contact <a href="mailto:adnanffo@gmail.com">adnanffo@gmail.com</a>.</p>
