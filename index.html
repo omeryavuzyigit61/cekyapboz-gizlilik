@@ -29,17 +29,17 @@
       <h1>ÇekYapBoz Gizlilik Politikası</h1>
       <a class="lang-link" href="./en.html">English</a>
     </div>
-    <p class="meta">Son güncelleme: <time datetime="2026-12-12">12 Aralık 2026</time></p>
-    <span class="badge">Reklamsız · Çocuk Dostu · Kişisel Veri Toplamaz</span>
+    <p class="meta">Son güncelleme: <time datetime="2026-12-19">19 Aralık 2026</time></p>
+    <span class="badge">Çocuk Dostu · Reklamlar yalnızca 18+ ve izinle</span>
   </header>
 
-  <p>Bu politika, ÇekYapBoz Android oyununun (<code>com.cekyapboz.app</code>) fotoğraf, müzik, oyun kayıtları ve isteğe bağlı çevrimiçi oyun özelliklerinde verileri nasıl işlediğini açıklar. ÇekYapBoz reklam göstermez, reklam kimliği (AAID) veya üçüncü taraf izleyici SDK’ları kullanmaz. Hesap oluşturmadan oynayabilirsiniz; isteğe bağlı çevrimiçi sıralama, dereceli lig ve 1v1 arkadaş yarışları kişisel bilgi istemeyen anonim bir kimlikle çalışır.</p>
+  <p>Bu politika, ÇekYapBoz Android oyununun (<code>com.cekyapboz.app</code>) fotoğraf, müzik, oyun kayıtları ve isteğe bağlı çevrimiçi oyun özelliklerinde verileri nasıl işlediğini açıklar. Uygulama reklam kimliğini (AAID) okumaz ve izleme amaçlı üçüncü taraf SDK’ları kullanmaz. Reklamlar yalnızca aşağıdaki “Reklam tercihleri” bölümündeki koşullarda gösterilebilir. Hesap oluşturmadan oynayabilirsiniz; isteğe bağlı çevrimiçi sıralama, dereceli lig ve 1v1 arkadaş yarışları kişisel bilgi istemeyen anonim bir kimlikle çalışır.</p>
 
-  <h2>Anonim çevrimiçi profil ve çocuk güvenli tasarım</h2>
-  <p>ÇekYapBoz; e-posta adresi, telefon numarası, gerçek ad, kesin doğum tarihi, cinsiyet veya konum bilgisi <strong>toplamaz</strong>. Çevrimiçi sıralama, dereceli yarışmalar, oyun içi Altın mağazası ve arkadaş düelloları için uygulama cihazda rastgele bir anonim kullanıcı kimliği (UUID) oluşturur.</p>
+  <h2>Profil ve isteğe bağlı hesap</h2>
+  <p>ÇekYapBoz; e-posta adresi, telefon numarası, gerçek ad, kesin doğum tarihi, cinsiyet veya konum bilgisi <strong>toplamaz</strong>. Misafir oyuncular için cihazda rastgele bir anonim kimlik (UUID) üretilir. Hesap oluşturmadan Misafir olarak oynayabilir veya isteğe bağlı olarak <strong>Kullanıcı Adı ve Şifre</strong> ile kalıcı hesap oluşturabilirsiniz.</p>
   <ul>
-    <li><strong>Onaylı takma ad ve avatar:</strong> Oyuncular serbest metin girmez; yalnızca önceden onaylı, güvenli sözlükten üretilen bir takma ad (ör. <em>Zümrüt Tilki 42</em>) ve avatar özelleştirmesi (maskot, kıyafet, şapka, masa teması, efekt) kullanır.</li>
-    <li><strong>Kurtarma kodu (<code>CYB-...</code>):</strong> Ebeveynlerin veya oyuncuların ilerlemeyi başka bir cihaza aktarabilmesi için oluşturulan kurtarma kodu sunucuda yalnızca tek yönlü kriptografik özet (hash) olarak saklanır; açık metin olarak tutulmaz.</li>
+    <li><strong>Takma ad veya filtrelenmiş kullanıcı adı:</strong> Misafir oyuncular güvenli sözlükten üretilen takma ad kullanır. İsteğe bağlı kalıcı hesap oluştururken seçilen kullanıcı adı (3–20 karakter) istemci ve sunucu tarafında çift katmanlı güvenlik filtresinden geçer; telefon numarası, e-posta, bağlantı ve uygunsuz kelimeler engellenir.</li>
+    <li><strong>Şifre ve kurtarma kodu (<code>CYB-...</code>):</strong> Kalıcı hesaplarda parola Supabase kimlik doğrulama sistemi tarafından güvenli biçimde özetlenir (hash). E-posta toplanmadığı için şifre sıfırlama yalnızca tek yönlü özetle saklanan kurtarma kodu üzerinden yapılır; kullanıcı dilediği zaman hesaptan çıkış (logout) yapabilir.</li>
     <li><strong>İsteğe bağlı yaş grubu:</strong> Profil ayarlarında yer alan yaş grubu tercihi (Belirtilmedi / 5–7 / 8–10 / 11+) kesin doğum tarihi almaz ve yalnızca genel kategori olarak saklanır.</li>
   </ul>
 
@@ -52,8 +52,8 @@
   </ul>
   <p>Dereceli yarışma sırasında adil oyunu korumak amacıyla yalnızca yarışma ekranında ve referans görsel penceresinde ekran görüntüsü alma geçici olarak engellenir; yarışma bittiğinde açılan tebrikler ve paylaşım ekranında bu engel otomatik olarak kalkar.</p>
 
-  <h2>Arkadaş kodu ve 1v1 ortak harita yarışları (sohbet yok)</h2>
-  <p>Oyuncular birbirlerini kullanıcı adı araması yapmadan, yalnızca rastgele üretilen paylaşılabilir <strong>Arkadaş Kodu (<code>ARK-XXXX-XXXX</code>)</strong> aracılığıyla arkadaş olarak ekleyebilir. Uygulama içinde <strong>mesajlaşma, sohbet, yorum, sesli iletişim veya serbest metin paylaşımı kesinlikle yoktur.</strong> Arkadaşlar yalnızca davet edenin seçtiği ortak bir yapboz haritası ve zorlukta karşılıklı süre/puan yarışı (1v1 VS) yapabilir.</p>
+  <h2>Arkadaş kodu, 3 modlu Arkadaşlarla Oyna ve güvenli emojiler (sohbet yok)</h2>
+  <p>Oyuncular birbirlerini yalnızca rastgele üretilen paylaşılabilir <strong>Arkadaş Kodu (<code>ARK-XXXX-XXXX</code>)</strong> aracılığıyla arkadaş olarak ekleyebilir. Uygulama içinde <strong>serbest metin mesajlaşma, sohbet, yorum veya sesli iletişim kesinlikle yoktur.</strong> Arkadaşlar birlikte 3 modda oynayabilir: <em>1v1 Hız Yarışı</em>, canlı <em>Ortak Yapboz</em> ve canlı <em>Parça Kapmaca</em>. Oyun ve lobi sırasında yalnızca önceden tanımlı 8 çocuk dostu emoji tepkisi gönderilebilir ve istenildiğinde sessize alınabilir.</p>
 
   <h2>Günlük sürpriz görseller ve bulut yapboz albümleri</h2>
   <p>Uygulama, günlük dereceli sürpriz görsellerini ve yayıncı tarafından eklenen yeni bulut yapboz albümlerini Supabase depolama alanından indirir ve çevrimdışı kullanım için cihazın önbelleğinde saklar. Bu görseller yalnızca yayıncı tarafından onaylanan çocuk güvenli içeriklerdir.</p>
@@ -71,6 +71,7 @@
   <p>Android yedeklemesi açıksa cihaz ayarlarına göre bazı yerel uygulama kayıtları Android tarafından yedeklenebilir veya yeni cihazınıza aktarılabilir. Yedeklemeyi Android ayarlarından yönetebilirsiniz.</p>
 
   <h2>Uygulama içi satın alımlar ve Google Play Billing</h2>
+  <p>Ücretsiz oyunda her moddan belirli sayıda yapboz açıktır. Premium (aylık veya yıllık abonelik) tüm modları, arkadaş maçlarını ve sınırsız fotoğrafı açar ve reklamsızdır. Tam Sürüm tek seferlik ödemedir. Aboneliklerde ödeme, iptal edilene kadar her dönem Google Play hesabınızdan otomatik yenilenir; Google Play’de Abonelikler bölümünden dilediğiniz zaman iptal edebilirsiniz. Lansmanın ilk 30 günü Premium’un ilk dönemi (ilk ay veya ilk yıl, yeni aboneler için) ve Tam Sürüm %20 indirimlidir; abonelikte indirim yalnızca ilk dönem için geçerlidir ve sonra normal fiyattan yenilenir.</p>
   <p>Google Play, tek kullanımlık yapboz hakkı ve Tam Sürüm için ödeme işlemini yürütür. ÇekYapBoz kart numaranızı, banka bilgilerinizi veya Google hesabı parolanızı görmez veya saklamaz. Google Play oyuna ürün kimliği, işlem durumu, satın alma belirteci ve imzalı doğrulama bilgisi verir. Oyun bu bilgileri satın alımı doğrulamak, hakkı kullandırmak, Tam Sürüm’ü geri yüklemek ve aynı işlemin birden fazla kez kullanılmasını önlemek için cihazda işler; ödeme kayıtları geliştirici sunucularına gönderilmez.</p>
   <p>Uygulamada kullanılan Google Play Billing kütüphanesi, satın alma hizmetini sağlamak ve teknik sorunları teşhis etmek amacıyla Google’a cihaz modeli, üretici, Android sürümü ve ağ türü gibi teknik tanılama verileri gönderebilir. Google Play satın alma kayıtlarınızı Google hesabınızdan yönetebilir ve ayrıntıları <a href="https://policies.google.com/privacy?hl=tr">Google Gizlilik Politikası</a> sayfasından inceleyebilirsiniz.</p>
   <p>Gece Lunaparkı ödülü kazanıldığında geçerlilik bitiş tarihi cihazdaki uygulama ayarlarında kaydedilir.</p>
@@ -83,8 +84,12 @@
     <li><strong>Çevrimiçi anonim kayıtların silinmesi:</strong> Supabase üzerinde tutulan anonim profil, sıralama, dereceli lig ve arkadaşlık kayıtlarının tamamen silinmesini talep etmek için takma adınızı veya <code>ARK-...</code> arkadaş kodunuzu belirterek <a href="mailto:adnanffo@gmail.com">adnanffo@gmail.com</a> adresine yazabilirsiniz. Silme talepleri en geç 30 gün içinde işleme alınır.</li>
   </ul>
 
+  <h2>Reklam tercihleri</h2>
+  <p>Reklamlar yalnızca ücretsiz hesaplarda ve lansmandan (ilk 30 gün reklamsızdır) sonra gösterilebilir. Premium ve Tam Sürüm sahipleri reklam görmez. Reklam destekli sürümde yalnızca 18 yaşını doldurduğunu belirten ve izin veren ücretsiz hesaplarda, oyun bittikten sonra kişiselleştirilmemiş reklam istenebilir. Yaş yanıtını sunucuya kaydetmeyiz. İzin vermezseniz oynamaya devam edebilirsiniz. Ayarlar üzerinden reklam iznini geri çekebilirsiniz.</p>
+  <p>Google AdMob reklam sunumu, ölçüm ve sahtekârlığı önleme amacıyla IP adresini, cihaz veya hesap tanımlayıcılarını, etkileşimleri ve tanılama verilerini işleyebilir. <a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın veri kullanımı</a> hakkında bilgi alabilirsiniz.</p>
+
   <h2>Çocukların gizliliği</h2>
-  <p>ÇekYapBoz, 13 yaşından küçük çocuklar dahil tüm aile için çocuk güvenliği önceliğiyle tasarlanmıştır. Uygulama çocuklardan kişisel bilgi, e-posta, gerçek ad, doğum tarihi veya iletişim bilgisi istemez; reklam göstermez ve oyuncular arası sohbet/yazışma içermez. Satın alma ekranı bir yetişkinden yardım istenmesini hatırlatır; ebeveynler Google Play ayarlarından satın alma onayı zorunlu kılabilir. Çocukların kişisel fotoğraf çekmesi, seçmesi veya paylaşması sırasında bir ebeveynin eşlik etmesini öneririz.</p>
+  <p>ÇekYapBoz, 13 yaşından küçük çocuklar dahil tüm aile için çocuk güvenliği önceliğiyle tasarlanmıştır. Uygulama çocuklardan kişisel bilgi, e-posta, gerçek ad, doğum tarihi veya iletişim bilgisi istemez; reklamları çocuklara göstermez (reklam yalnızca 18 yaşını doldurduğunu belirten ve izin veren oyunculara sunulur, içeriği genel kitle (G) ile sınırlıdır ve kişiselleştirilmez) ve oyuncular arası sohbet/yazışma içermez. Satın alma ekranı bir yetişkinden yardım istenmesini hatırlatır; ebeveynler Google Play ayarlarından satın alma onayı zorunlu kılabilir. Çocukların kişisel fotoğraf çekmesi, seçmesi veya paylaşması sırasında bir ebeveynin eşlik etmesini öneririz.</p>
 
   <h2>İletişim ve değişiklikler</h2>
   <p>Google Play yayıncısı <strong>Pandafy</strong>, geliştirici <strong>AffO</strong>. Gizlilik, erişim ve veri silme talepleri için <a href="mailto:adnanffo@gmail.com">adnanffo@gmail.com</a> adresinden bize ulaşabilirsiniz.</p>
